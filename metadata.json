@@ -1,0 +1,6 @@
+{
+  "name": "FlowFinance",
+  "description": "Premium futuristic AI-powered Budget Management Website with advanced data visualizations, interactive forecasting, automated expense tracking, smart goals, and an AI-guided financial coach.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
